@@ -43,6 +43,12 @@
 - **データ分析**: pandas, NumPy, Matplotlib
 - **音声処理**: Praat, librosa
 
+## ⚠️ Note / 注意事項
+
+Some Jupyter notebook files (`.ipynb`) contain embedded images and outputs from training, which may result in large file sizes. These outputs are kept intentionally to show the learning process and results.
+
+一部のJupyter notebookファイル（`.ipynb`）には、学習時の画像や出力が埋め込まれており、ファイルサイズが大きくなっている場合があります。学習過程と結果を示すため、これらの出力は意図的に保持しています。
+
 ## 📂 ディレクトリ構造
 
 ```
